@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# StudyHub — Free Student & Teacher Workspace
+
+StudyHub is a 100% free, clean, distraction-free web application built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **SQLite** (`node:sqlite`).
+
+## Features
+
+- **Email + OTP Authentication**: Passwordless 6-digit one-time passcode login with HMAC-hashed OTPs, rate limiting, attempt limits, and `HttpOnly` sessions.
+- **Sticky Notes**: Create, pin, edit, search, and color-code quick study reminders.
+- **Syllabus & Backlog Tracker**: Organize subjects and chapters (`Covered`, `In Progress`, `Backlog Pending`) with completion progress and priority levels.
+- **AI Quiz & Chapter Problems**: Generate interactive 5-question quizzes or 4 step-by-step practice problems powered by the **Google Gemini Free Tier** (with an automatic built-in offline fallback).
+- **Presentation Prep Board**: Multi-slide canvas with freehand pen, boxes, text labels, undo, and full-screen Present Mode.
+- **Books & PDF Library**: Upload PDFs (up to 25 MB) with magic-byte validation and read them in the built-in viewer.
 
 ## Getting Started
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. (Optional) Copy `.env.example` to `.env.local` to add your free `GEMINI_API_KEY` or SMTP credentials:
+   ```bash
+   cp .env.example .env.local
+   ```
+   Without any `.env` configuration, StudyHub runs out of the box using **Dev Preview OTP** and the **built-in offline quiz/problem engine**.
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+4. Open [http://localhost:3000](http://localhost:3000).

@@ -1,0 +1,9 @@
+{
+  "appId": "com.pythonrusting.studyhub",
+  "appName": "StudyHub",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
